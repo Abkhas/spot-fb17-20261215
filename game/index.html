@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Canal Festival</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f6efdd; }
+  #game { position: fixed; inset: 0; margin: auto; width: min(100vw, 160vh); height: min(100vh, 62.5vw); display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1024" height="640" aria-label="Twin Canal Festival: a spot-the-difference game with two painted canal scenes side by side"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
